@@ -13,7 +13,7 @@ import universaljson
 version = universaljson.__version__
 
 setup(
-    name="UniversalJson",
+    name="Universal JSON",
     version=version,
     description="JSON (de)serialization with support of NumPy, Pandas, PyTorch, TensorFlow, and JAX.",
     long_description=readme,
