@@ -19,7 +19,7 @@ Additionally, it provides a simple solution for a common data format issue: file
 
 *   **Seamless Serialization**: Effortlessly convert complex scientific objects into JSON.
 *   **Metadata Preservation**: Keeps track of `dtype` and `shape` for accurate reconstruction.
-*   **Drop-in Replacement**: For standard JSON files, you can use `universal_json` just like you would use `json`.
+*   **Drop-in Replacement**: For standard JSON files, you can use `universaljson` just like you would use `json`.
 *   **JSON Bucket Support**: Easily read files with multiple, concatenated JSON objects.
 *   **Graceful Fallbacks**: If a library like PyTorch or TensorFlow is not installed, the library will simply not handle their specific data types, without crashing.
 *   **Supported Libraries**:
@@ -118,7 +118,7 @@ with open("reports.log", "r") as f:
 *   `load_json_bucket(fp, **kwargs)` & `loads_json_bucket(s, **kwargs)`
     *   Use specifically for deserializing streams of concatenated JSON objects. Returns a list of Python objects.
 
-For more details, please refer to the docstrings in the `universal_json.py` file or the official Python `json` library documentation, as the function signatures are compatible.
+For more details, please refer to the docstrings in the `universaljson.py` file or the official Python `json` library documentation, as the function signatures are compatible.
 
 
 ## Author
